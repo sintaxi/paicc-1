@@ -16,6 +16,8 @@ for word in words:
         word_counts[word] = 1
 
 # Print the word counts with visual bars, sorted by count descending
+# Only show words that appear more than 3 times
 for word, count in sorted(word_counts.items(), key=lambda x: x[1], reverse=True):
-    bar = '#' * count
-    print(f"{word}: {count} {bar}")
+    if count > 3:
+        bar = '#' * count
+        print(f"{word}: {count} {bar}")
