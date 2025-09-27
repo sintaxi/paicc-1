@@ -20,4 +20,4 @@ for word in words:
 for word, count in sorted(word_counts.items(), key=lambda x: x[1], reverse=True):
     if count > 3:
         bar = '#' * count
-        print(f"{word}: {count} {bar}")
+        print(f"{word} ({count}) {bar}")
