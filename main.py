@@ -15,6 +15,7 @@ for word in words:
     else:
         word_counts[word] = 1
 
-# Print the word counts
+# Print the word counts with visual bars
 for word, count in sorted(word_counts.items()):
-    print(f"{word}: {count}")
+    bar = '#' * count
+    print(f"{word}: {count} {bar}")
