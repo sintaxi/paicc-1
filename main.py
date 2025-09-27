@@ -1,3 +1,6 @@
+def print_message(msg):
+    print(msg)
+
 message = "hello ai coding world"
 for i in range(10):
-    print(message)
+    print_message(message)
